@@ -2,6 +2,8 @@ import numpy as np
 from tiny_network import TinyNetwork
 from loss import binary_cross_entropy
 
+import utils.transport
+import utils.session
 network = TinyNetwork(seed=42)
 x = np.array([0.0, 1.0])
 target = 1.0
